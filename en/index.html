@@ -11,46 +11,41 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="galaxy" aria-hidden="true">
-    <div class="g-nebula"></div>
-    <div class="g-stars g-stars-1"></div>
-    <div class="g-stars g-stars-2"></div>
-    <div class="g-stars g-stars-3"></div>
-    <div class="g-sun"></div>
-    <div class="g-orbit g-orbit-1"><div class="g-planet g-planet-1"></div></div>
-    <div class="g-orbit g-orbit-2"><div class="g-planet g-planet-2"><span class="g-ring"></span></div></div>
-    <div class="g-orbit g-orbit-3"><div class="g-planet g-planet-3"></div></div>
-    <div class="g-shooting"></div>
-  </div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container site-header-inner">
-      <a class="site-logo" href="index.html">HESHAM.</a>
+    <div class="container site-header-inner navbar">
+      <a class="nav-logo" href="index.html">Hesham<span class="nav-logo-dot" aria-hidden="true">.</span></a>
       <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="menu-toggle" for="nav-toggle" aria-label="Toggle navigation">
-        <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <label class="nav-burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </label>
-      <nav class="primary-nav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
         </ul>
+        <a class="btn btn-outline nav-cta" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
       </nav>
     </div>
   </header>
-  <main id="main-content">
-    <section class="hero section" aria-labelledby="hero-title">
+  <main id="main">
+    <!-- ===== HERO SECTION START ===== -->
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-layout grid grid-2">
         <div class="hero-content">
-          <h1 class="hero-title" id="hero-title">Hello, I'm Hesham Hussein</h1>
+          <p class="label">Front-End Developer · Egypt</p>
+          <h1 class="hero-title" id="hero-title">Hello, I'm Hesham Hussein.</h1>
+          <p class="hero-editorial">Turning ideas into clean, <i class="accent-word">thoughtful</i> web pages.</p>
           <p class="welcome" aria-label="Welcome to my portfolio. Glad you stopped by.">
             <span class="type type-1">Welcome to my portfolio.</span>
             <span class="type type-2">Glad you stopped by.</span>
           </p>
-          <p class="hero-role">Front-End Developer</p>
           <div class="hero-description">
             <p>I build clean, responsive pages with HTML5, CSS3 and CSS Grid, and I'm improving my JavaScript skills.</p>
             <p>My marketing background helps me think about how a page communicates with its visitors, not only how it looks.</p>
@@ -61,67 +56,124 @@
             <a class="btn btn-outline" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
           </div>
         </div>
-        <div class="hero-photo" role="img" aria-label="Hesham Hussein profile photo">
-          <img src="../images/Gemini_Generated_Image_2gqlwe2gqlwe2gql.jpg" alt="Hesham Hussein" width="320" height="320">
-        </div>
+        <figure class="home-hero-photo">
+          <img src="../images/Gemini_Generated_Image_2gqlwe2gqlwe2gql.jpg" alt="Portrait of Hesham Hussein" width="928" height="1152">
+        </figure>
       </div>
     </section>
+    <!-- ===== HERO SECTION END ===== -->
 
-    <section class="section about-preview" aria-labelledby="about-preview-title">
-      <div class="container about-preview-layout grid grid-2">
-        <div class="about-preview-content">
-          <h2 class="section-title" id="about-preview-title">About Me</h2>
-          <p>I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade. My passion for computers and technology led me to web development, and I'm currently learning Front-End development at HABIB Academy.</p>
-        </div>
-        <div class="about-preview-action">
-          <a class="btn btn-outline" href="about.html">Read More</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills-section" aria-labelledby="skills-title">
+    <!-- ===== FACTS SECTION START ===== -->
+    <section class="section facts-strip" aria-labelledby="facts-title">
       <div class="container">
-        <h2 class="section-title" id="skills-title">Skills</h2>
-        <ul class="skills-list">
-          <li class="skill-item"><span class="skill-name">HTML5</span><span class="skill-level comfortable">Comfortable</span></li>
-          <li class="skill-item"><span class="skill-name">CSS3</span><span class="skill-level comfortable">Comfortable</span></li>
-          <li class="skill-item"><span class="skill-name">CSS Grid</span><span class="skill-level practicing">Practicing</span></li>
-          <li class="skill-item"><span class="skill-name">Responsive Design</span><span class="skill-level practicing">Practicing</span></li>
-          <li class="skill-item"><span class="skill-name">JavaScript</span><span class="skill-level learning">Learning</span></li>
-          <li class="skill-item"><span class="skill-name">VS Code</span></li>
+        <h2 class="visually-hidden" id="facts-title">Quick facts</h2>
+        <ul class="facts-list">
+          <li><span class="badge">Based in Egypt</span></li>
+          <li><span class="badge">Open to Junior roles, internships, freelance</span></li>
+          <li><span class="badge">3 practice projects</span></li>
         </ul>
       </div>
     </section>
+    <!-- ===== FACTS SECTION END ===== -->
 
-    <section class="section services-section" aria-labelledby="services-title">
+    <!-- ===== ABOUT PREVIEW SECTION START ===== -->
+    <section class="section about-preview" aria-labelledby="about-preview-title">
+      <div class="container about-preview-layout grid grid-2">
+        <div class="about-preview-content">
+          <p class="label">About</p>
+          <h2 class="section-title" id="about-preview-title">A bit <i class="accent-word">about</i> me</h2>
+          <p>I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade. My passion for computers and technology led me to web development, and I'm currently learning Front-End development at HABIB Academy.</p>
+        </div>
+        <div class="about-preview-action">
+          <a class="btn btn-outline" href="about.html">Read more</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== ABOUT PREVIEW SECTION END ===== -->
+
+    <!-- ===== SKILLS SECTION START ===== -->
+    <section class="section skills-section" aria-labelledby="skills-title">
       <div class="container">
-        <h2 class="section-title" id="services-title">Services</h2>
-        <div class="grid grid-3 services-grid">
-          <article class="card service-card">
-            <h3>Building responsive landing pages</h3>
+        <div class="section-heading">
+          <p class="label">Skills</p>
+          <h2 class="section-title" id="skills-title">What I <i class="accent-word">work</i> with</h2>
+        </div>
+        <div class="bento">
+          <article class="card skill-card">
+            <h3>Languages</h3>
+            <ul class="home-skill-list">
+              <li><span>HTML5</span><span class="skill-level comfortable">Comfortable</span></li>
+              <li><span>CSS3</span><span class="skill-level comfortable">Comfortable</span></li>
+              <li><span>JavaScript</span><span class="skill-level learning">Learning</span></li>
+            </ul>
           </article>
-          <article class="card service-card">
-            <h3>Converting designs into HTML &amp; CSS pages</h3>
+          <article class="card skill-card">
+            <h3>Layout</h3>
+            <ul class="home-skill-list">
+              <li><span>CSS Grid</span><span class="skill-level practicing">Practicing</span></li>
+            </ul>
           </article>
-          <article class="card service-card">
-            <h3>Restaurant and brand showcase websites</h3>
+          <article class="card skill-card">
+            <h3>Tools</h3>
+            <ul class="home-skill-list">
+              <li><span>VS Code</span></li>
+            </ul>
+          </article>
+          <article class="card skill-card">
+            <h3>Strengths</h3>
+            <ul class="strength-list">
+              <li class="tag">Attention to detail</li>
+              <li class="tag">Fast learner</li>
+              <li class="tag">Problem solving</li>
+              <li class="tag">Design sense</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
+    <!-- ===== SKILLS SECTION END ===== -->
 
-    <section class="section featured-projects" aria-labelledby="featured-projects-title">
+    <!-- ===== SERVICES SECTION START ===== -->
+    <section class="section services-section" aria-labelledby="services-title">
       <div class="container">
-        <h2 class="section-title" id="featured-projects-title">Featured Projects</h2>
+        <div class="section-heading">
+          <p class="label">Services</p>
+          <h2 class="section-title" id="services-title">Pages made with care</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service-card">
+            <h3>Responsive landing pages</h3>
+            <p>Build clear landing-page layouts that adapt to different screen sizes.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Design to HTML and CSS</h3>
+            <p>Translate supplied design references into structured HTML and CSS pages.</p>
+          </article>
+          <article class="card service-card">
+            <h3>Restaurant and brand showcases</h3>
+            <p>Create easy-to-browse pages that present a restaurant or brand and its offerings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SERVICES SECTION END ===== -->
+
+    <!-- ===== SELECTED WORK SECTION START ===== -->
+    <section class="section selected-work-section" aria-labelledby="selected-work-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="label">Selected Work</p>
+          <h2 class="section-title" id="selected-work-title">Practice projects</h2>
+        </div>
         <div class="grid grid-3 project-grid">
           <article class="card project-card">
-            <img class="project-image" src="../images/LIV-DIPO.jpg" alt="LIV-DIPO clothing brand landing page screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/LIV-DIPO.jpg" alt="LIV-DIPO clothing brand landing page preview" width="3200" height="2400" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
-                <h3>LIV-DIPO – Clothing Brand Landing Page</h3>
+                <h3>LIV-DIPO</h3>
                 <span class="tag">Practice Project</span>
               </div>
-              <p class="project-description">A landing page for a clothing brand, built to practice presenting a brand identity and its products in a clean, well-organized, visually consistent layout.</p>
+              <p class="project-description">A clothing brand landing page created to practice presenting its identity and products in a clean, consistent layout.</p>
               <div class="project-technologies">
                 <span class="project-meta-label">Technologies</span>
                 <ul>
@@ -131,19 +183,19 @@
               </div>
               <div class="project-links">
                 <a class="btn btn-primary" href="project-liv-dipo.html">View Details</a>
-                <a class="project-github-link" href="https://github.com/heshham132-ui/LIV-DIPO.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-outline" href="https://github.com/heshham132-ui/LIV-DIPO.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="btn btn-disabled" type="button" disabled>Coming Soon</button>
               </div>
             </div>
           </article>
-
           <article class="card project-card">
-            <img class="project-image" src="../images/Zain%20Restaurant.jpg" alt="Zain Restaurant website screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/Zain%20Restaurant.jpg" alt="Zain Restaurant website preview" width="732" height="552" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
-                <h3>Zain Restaurant Website</h3>
+                <h3>Zain Restaurant</h3>
                 <span class="tag">Practice Project</span>
               </div>
-              <p class="project-description">A website for a restaurant named Zain, built with HTML and CSS with simple, eye-comfortable visual effects, focusing on presenting the restaurant in a welcoming and easy-to-browse way.</p>
+              <p class="project-description">A restaurant website focused on a welcoming presentation and easy browsing, with simple visual effects.</p>
               <div class="project-technologies">
                 <span class="project-meta-label">Technologies</span>
                 <ul>
@@ -153,19 +205,19 @@
               </div>
               <div class="project-links">
                 <a class="btn btn-primary" href="project-zain.html">View Details</a>
-                <a class="project-github-link" href="https://github.com/heshham132-ui/zain-HESHAM.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-outline" href="https://github.com/heshham132-ui/zain-HESHAM.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="btn btn-disabled" type="button" disabled>Coming Soon</button>
               </div>
             </div>
           </article>
-
           <article class="card project-card">
-            <img class="project-image" src="../images/3.%20Company%20Website%20Builder.jpg" alt="Company Website Builder landing page screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/3.%20Company%20Website%20Builder.jpg" alt="Company Website Builder landing page preview" width="1600" height="1200" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
-                <h3>Company Website Builder Landing Page</h3>
+                <h3>Company Website</h3>
                 <span class="tag">Practice Project</span>
               </div>
-              <p class="project-description">A landing page for a service that creates websites for companies, built with HTML and CSS with subtle effects and simple animations, focusing on presenting the service clearly and guiding visitors toward taking action.</p>
+              <p class="project-description">A landing page for a service that creates company websites, focused on presenting the service clearly and guiding visitors toward action.</p>
               <div class="project-technologies">
                 <span class="project-meta-label">Technologies</span>
                 <ul>
@@ -175,63 +227,68 @@
               </div>
               <div class="project-links">
                 <a class="btn btn-primary" href="project-company-site.html">View Details</a>
-                <a class="project-github-link" href="https://github.com/heshham132-ui/shs.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-outline" href="https://github.com/heshham132-ui/shs.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="btn btn-disabled" type="button" disabled>Coming Soon</button>
               </div>
             </div>
           </article>
         </div>
       </div>
     </section>
+    <!-- ===== SELECTED WORK SECTION END ===== -->
 
-    <section class="section why-work-with-me" aria-labelledby="why-work-title">
+    <!-- ===== WHY WORK WITH ME SECTION START ===== -->
+    <section class="section why-work-section" aria-labelledby="why-work-title">
       <div class="container">
-        <h2 class="section-title" id="why-work-title">Why Work With Me</h2>
-        <div class="grid grid-3 why-grid">
+        <div class="section-heading">
+          <p class="label">Why Work With Me</p>
+          <h2 class="section-title" id="why-work-title">How I approach my work</h2>
+        </div>
+        <div class="grid grid-3">
           <article class="card why-card">
-            <span class="why-icon" aria-hidden="true">&#9678;</span>
-            <h3>Attention to Detail</h3>
-            <p>I'm detail-oriented and pay attention to the details in my work.</p>
+            <h3>Attention to detail</h3>
+            <p>I pay close attention to details while building and practicing front-end pages.</p>
           </article>
           <article class="card why-card">
-            <span class="why-icon" aria-hidden="true">&#8593;</span>
-            <h3>Fast Learning</h3>
-            <p>I'm a fast learner and continue developing my front-end skills.</p>
+            <h3>Fast learner</h3>
+            <p>I enjoy learning new concepts and applying them through practice.</p>
           </article>
           <article class="card why-card">
-            <span class="why-icon" aria-hidden="true">&#9881;</span>
-            <h3>Problem Solving</h3>
-            <p>I enjoy solving problems.</p>
+            <h3>Problem solving</h3>
+            <p>I work through coding challenges step by step.</p>
           </article>
           <article class="card why-card">
-            <span class="why-icon" aria-hidden="true">&#10022;</span>
-            <h3>Design Sense</h3>
-            <p>I enjoy designing and have a sense for visual design.</p>
+            <h3>Design sense</h3>
+            <p>I care about clear visual presentation and readable layouts.</p>
           </article>
           <article class="card why-card">
-            <span class="why-icon" aria-hidden="true">&#9673;</span>
-            <h3>Understanding Marketing and Customer Behavior</h3>
-            <p>My academic background in Marketing and Foreign Trade helps me consider how websites communicate with visitors and what customers need.</p>
+            <h3>Marketing perspective</h3>
+            <p>My Marketing and Foreign Trade studies give me an academic perspective on how pages communicate with visitors and customer behavior.</p>
           </article>
         </div>
       </div>
     </section>
+    <!-- ===== WHY WORK WITH ME SECTION END ===== -->
 
-    <section class="section collaboration-cta" aria-labelledby="collaboration-title">
+    <!-- ===== CALL TO ACTION SECTION START ===== -->
+    <section class="section call-to-action-section" aria-labelledby="call-to-action-title">
       <div class="container">
-        <div class="cta-panel">
-          <h2 class="section-title" id="collaboration-title">Let's Work Together</h2>
-          <p>I'm looking for a Junior Front-End Developer opportunity, an internship, or freelance work where I can grow and contribute.</p>
+        <div class="cta-panel home-cta-panel">
+          <h2 class="section-title" id="call-to-action-title">Let's start a conversation</h2>
+          <p>I'm open to Junior roles, internships, and freelance opportunities. Get in touch to connect.</p>
           <a class="btn btn-primary" href="contact.html">Contact Me</a>
         </div>
       </div>
     </section>
+    <!-- ===== CALL TO ACTION SECTION END ===== -->
+
   </main>
   <footer class="site-footer">
-    <div class="container site-footer-inner">
+    <div class="container site-footer-inner footer-grid">
       <div class="footer-intro">
         <p class="footer-name">Hesham Hussein</p>
-        <p class="footer-role">Front-End Developer in training</p>
-        <p class="footer-bio">I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade.</p>
+        <p class="footer-role">Junior Front-End Developer</p>
+        <p class="footer-bio">Based in Egypt. Open to Junior roles, internships, and freelance.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <p class="footer-heading">Pages</p>
@@ -246,13 +303,13 @@
       <div class="footer-contact">
         <p class="footer-heading">Contact</p>
         <ul>
-          <li>GitHub: <a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer">heshham132-ui</a></li>
-          <li>LinkedIn: <a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer">Hesham Hussein</a></li>
-          <li>WhatsApp: <a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer">01157721879</a></li>
-          <li>Email: <a href="mailto:heshham132@gmail.com">heshham132@gmail.com</a></li>
+          <li><a href="mailto:heshham132@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Hesham">Email</a></li>
+          <li><a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer" aria-label="Chat with Hesham on WhatsApp">WhatsApp</a></li>
+          <li><a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's GitHub profile">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's LinkedIn profile">LinkedIn</a></li>
         </ul>
       </div>
-      <p class="footer-copyright">Copyright &copy; 2026 Hesham Hussein.</p>
+      <p class="footer-copyright">© 2026 Hesham Hussein</p>
     </div>
   </footer>
 </body>

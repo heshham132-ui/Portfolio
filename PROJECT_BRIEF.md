@@ -8,10 +8,23 @@
 - المهارات المؤكدة: HTML5, CSS3, JavaScript (أساسي/قيد التعلم), CSS Grid, VS Code
 - نقاط التميز: الاهتمام بالتفاصيل، سرعة التعلم، حل المشكلات، حس التصميم
 - الهدف: وظيفة Junior Front-End Developer / تدريب Internship / عمل حر Freelancing
-- الأقسام الإضافية: شريط مهارات، خدمات، زر تحميل CV، شهادات
+- أقسام الصفحة الرئيسية: Hero، Facts، About Preview، Skills، Services، Selected Work، Why Work With Me، Call to Action
+- الموقع الحالي يتكون من ثماني صفحات باللغة الإنجليزية داخل en/، وصفحة الجذر index.html التي تحوّل إلى الصفحة الرئيسية.
+- صورة Hesham الشخصية مؤكدة ومستخدمة في الصفحة الرئيسية وصفحة About.
 
-## Placeholders (لا تخترع قيمًا لها)
-[ADD_EMAIL] [ADD_WHATSAPP] [ADD_GITHUB_PROFILE] [ADD_LINKEDIN] [ADD_COUNTRY] [ADD_PHOTO] [ADD_LIVE_DEMO_LINKS]
+## Real Contact Data (use as-is)
+
+- Country: Egypt
+- Email: [heshham132@gmail.com](mailto:heshham132@gmail.com)
+- WhatsApp: +20 1157721879 (link: [https://wa.me/201157721879](https://wa.me/201157721879))
+- GitHub: [https://github.com/heshham132-ui](https://github.com/heshham132-ui)
+- LinkedIn: [https://www.linkedin.com/in/hesham-hussein-341427349](https://www.linkedin.com/in/hesham-hussein-341427349)
+- CV file: assets/Hesham-Hussein-CV.pdf
+- Confirmed photo: images/Gemini_Generated_Image_2gqlwe2gqlwe2gql.jpg
+
+## Still Placeholders (never invent values)
+[ADD_LIVE_DEMO_LINKS] [ADD_DOMAIN]
+Training start year is unknown: never display a year for HABIB Academy, write "In progress".
 
 ## نبذة EN
 I'm Hesham Hussein, a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade. My passion for computers and technology led me to web development, and I'm currently learning Front-End development at HABIB Academy.
@@ -47,11 +60,13 @@ I'm detail-oriented, a fast learner, and I enjoy solving problems and designing.
 ## قاعدة تفاصيل المشاريع
 أي ميزات أو أقسام أو تحديات تُكتب في صفحات تفاصيل المشاريع يجب أن تُستخرج من الكود الفعلي في مجلد projects-source/، ثم تُعرض عليّ للتأكيد قبل كتابتها. ما لا يمكن التأكد منه يُترك Placeholder.
 
-## Visual Identity
-Calm Modern Dark (مريح للعين).
-Background #0B1020 | Surface #151B30 | Primary #7C83FF | Accent #5EEAD4 | Warm #FBBF77 | Text #E8ECF5 | Muted #9AA3B8
-Font: Poppins. Site language: English only.
-ممنوع الألوان الصارخة جدًا أو الأبيض النقي #FFFFFF للنصوص الكبيرة أو الأسود النقي للخلفية.
+## Visual Identity: Editorial Calm (implemented CSS tokens are the source of truth)
+Dark: bg #0B1020 | surface #151B30 | text #E8ECF5 | muted #9AA3B8 | primary #7C83FF | accent #5EEAD4 | warm #FBBF77 | lavender #C4B5FD
+Light: bg #F6F1EA | surface #FBF8F3 | text #1B1F2A | muted #5B6272 | primary #4F46E5 | accent #0F766E | warm #B45309 | lavender #7C3AED
+The theme follows the visitor's device using light-dark(); there is no theme toggle.
+Fonts: Archivo (headings, weight 800), Instrument Serif italic (accent words), and Inter (body and labels), loaded from Google Fonts with system fallbacks.
+Headings use a heavy style; italic accent words use the lavender token.
+Backgrounds use the theme background and surface tokens; no pure black background is used.
 
 ## قواعد صارمة
 1. لا تخترع خبرات أو شهادات أو مهارات أو مشاريع أو أرقام أو نتائج أو عملاء أو روابط.
@@ -60,16 +75,16 @@ Font: Poppins. Site language: English only.
 4. كل المشاريع تُوصف على أنها Practice Projects.
 5. لا روابط Live Demo وهمية؛ إن لم تتوفر اجعلها "Coming Soon" معطّلة.
 6. لا JavaScript في الموقع.
-7. الشهادات المعروضة: Bachelor of Commerce (Marketing & Foreign Trade) وتدريب HABIB ACADEMY فقط.
+7. بيانات التعليم والتدريب المؤكدة فقط: Bachelor of Commerce (Marketing & Foreign Trade), 2020، وتدريب HABIB ACADEMY مع الحالة "In progress".
 
-## Galaxy Background & Animation Rules
-1. الخلفية "Galaxy": مجرة فيها سديم ناعم + نجوم على 3 طبقات + شمس متوهجة بهدوء + 3 كواكب تدور ببطء (أحدها بحلقات) + شهاب نادر.
-2. الخلفية عنصر ثابت (position: fixed) خلف المحتوى، مع pointer-events: none وaria-hidden="true".
-3. الألوان هادئة وغير مشبعة، والشمس خافتة بحيث لا تسبب إبهارًا، والنص يبقى واضحًا فوقها (overlay خفيف عند الحاجة).
-4. الحركة بطيئة وهادئة، تستخدم transform وopacity فقط.
-5. احترام prefers-reduced-motion: تتوقف كل الحركات وتبقى الخلفية ثابتة.
-6. على الموبايل: قلّل النجوم وأخفِ كوكبًا واحدًا لتحسين الأداء.
-7. تأثيرات 3D في المكونات بـ CSS فقط (perspective, preserve-3d, rotateX/rotateY/translateZ).
-8. رسالة الترحيب تُكتب حرف حرف بـ CSS فقط (steps) بدون JavaScript، والنص موجود في HTML كاملًا (للقارئات الصوتية)، ومع reduced-motion يظهر كاملًا فورًا.
-9. كل عناصر الصفحة الرئيسية لها Hover وFocus-visible واضحين، ويُلغى الهوفر المعقد على اللمس.
-10. ممنوع JavaScript أو أي مكتبة.
+## Implemented Design & Motion
+
+- The site uses semantic HTML5 and CSS only; no JavaScript or UI framework is included.
+- CSS layers and theme tokens are used. The background is a subtle gradient with faint stars in dark mode only.
+- The welcome typewriter effect appears in the Hero using CSS steps(); its complete text remains in HTML and it is disabled for reduced-motion preferences.
+- Scroll reveal is progressive-enhancement CSS with a visible static fallback. Hover effects are subtle; there is no 3D tilt, parallax, or rotating object.
+- Reduced-motion preferences disable animations, transitions, and smooth scrolling.
+- Skills use a Bento grid. Services and project cards use responsive grids; the three projects are not a carousel.
+- The contact form uses a mailto action and relies on the visitor's email application; it is not a hosted form service.
+- The resume page includes the confirmed 2020 graduation year and lists HABIB ACADEMY as "In progress"; no training year is claimed.
+- Never add invented skills, clients, results, achievements, or numbers. The three projects are practice projects.

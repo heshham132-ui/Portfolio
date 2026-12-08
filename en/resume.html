@@ -4,49 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hesham Hussein Resume | Front-End Developer</title>
-  <meta name="description" content="View Hesham Hussein's front-end developer resume, including education, HABIB Academy training, skills, projects, and contact placeholders.">
+  <meta name="description" content="View Hesham Hussein's front-end developer resume, including education, HABIB Academy training, skills, practice projects, and contact details.">
   <meta property="og:title" content="Hesham Hussein Resume | Front-End Developer">
-  <meta property="og:description" content="View Hesham Hussein's front-end developer resume, including education, HABIB Academy training, skills, projects, and contact placeholders.">
+  <meta property="og:description" content="View Hesham Hussein's front-end developer resume, including education, HABIB Academy training, skills, practice projects, and contact details.">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="galaxy" aria-hidden="true">
-    <div class="g-nebula"></div>
-    <div class="g-stars g-stars-1"></div>
-    <div class="g-stars g-stars-2"></div>
-    <div class="g-stars g-stars-3"></div>
-    <div class="g-sun"></div>
-    <div class="g-orbit g-orbit-1"><div class="g-planet g-planet-1"></div></div>
-    <div class="g-orbit g-orbit-2"><div class="g-planet g-planet-2"><span class="g-ring"></span></div></div>
-    <div class="g-orbit g-orbit-3"><div class="g-planet g-planet-3"></div></div>
-    <div class="g-shooting"></div>
-  </div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container site-header-inner">
-      <a class="site-logo" href="index.html">HESHAM.</a>
+    <div class="container site-header-inner navbar">
+      <a class="nav-logo" href="index.html">Hesham<span class="nav-logo-dot" aria-hidden="true">.</span></a>
       <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="menu-toggle" for="nav-toggle" aria-label="Toggle navigation">
-        <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <label class="nav-burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </label>
-      <nav class="primary-nav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><a class="nav-link" href="resume.html" aria-current="page">Resume</a></li>
         </ul>
+        <a class="btn btn-outline nav-cta" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
       </nav>
     </div>
   </header>
-  <main class="resume-page" id="main-content">
+  <main class="resume-page" id="main">
     <div class="container resume-container">
       <div class="resume-toolbar">
         <a class="btn btn-primary" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
       </div>
 
+      <!-- ===== RESUME PROFILE SECTION START ===== -->
       <section class="resume-section resume-personal" aria-labelledby="resume-name">
         <h1 class="resume-name" id="resume-name">Hesham Hussein</h1>
         <p class="resume-job-title">Front-End Developer</p>
@@ -58,14 +52,18 @@
           <p>LinkedIn: <a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer">Hesham Hussein</a></p>
         </address>
       </section>
+      <!-- ===== RESUME PROFILE SECTION END ===== -->
 
+      <!-- ===== PROFESSIONAL SUMMARY SECTION START ===== -->
       <section class="resume-section" aria-labelledby="summary-title">
         <h2 class="resume-section-title" id="summary-title">Professional Summary</h2>
         <p>I'm Hesham Hussein, a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade. My passion for computers and technology led me to web development, and I'm currently learning Front-End development at HABIB Academy.</p>
         <p>I build clean, responsive pages with HTML5, CSS3 and CSS Grid, and I'm improving my JavaScript skills. My marketing background helps me think about how a page communicates with its visitors, not only how it looks.</p>
         <p>I'm detail-oriented, a fast learner, and I enjoy solving problems and designing. I'm looking for a Junior Front-End role, an internship, or freelance work where I can grow and contribute.</p>
       </section>
+      <!-- ===== PROFESSIONAL SUMMARY SECTION END ===== -->
 
+      <!-- ===== TECHNICAL SKILLS SECTION START ===== -->
       <section class="resume-section" aria-labelledby="technical-skills-title">
         <h2 class="resume-section-title" id="technical-skills-title">Technical Skills</h2>
         <ul class="resume-skills-list">
@@ -76,7 +74,9 @@
           <li><span>VS Code</span></li>
         </ul>
       </section>
+      <!-- ===== TECHNICAL SKILLS SECTION END ===== -->
 
+      <!-- ===== EDUCATION SECTION START ===== -->
       <section class="resume-section" aria-labelledby="education-title">
         <h2 class="resume-section-title" id="education-title">Education</h2>
         <article class="resume-entry">
@@ -85,16 +85,20 @@
           <p class="resume-year">2020</p>
         </article>
       </section>
+      <!-- ===== EDUCATION SECTION END ===== -->
 
+      <!-- ===== TRAINING SECTION START ===== -->
       <section class="resume-section" aria-labelledby="training-title">
         <h2 class="resume-section-title" id="training-title">Training</h2>
         <article class="resume-entry">
           <h3>HABIB ACADEMY</h3>
           <p>Front-End Development Training</p>
-          <p class="resume-year">[ADD_YEAR]</p>
+          <p class="resume-year">In progress</p>
         </article>
       </section>
+      <!-- ===== TRAINING SECTION END ===== -->
 
+      <!-- ===== PROJECTS SECTION START ===== -->
       <section class="resume-section" aria-labelledby="resume-projects-title">
         <h2 class="resume-section-title" id="resume-projects-title">Projects</h2>
         <article class="resume-entry resume-project">
@@ -116,7 +120,9 @@
           <a href="https://github.com/heshham132-ui/shs.git" target="_blank" rel="noopener noreferrer">GitHub</a>
         </article>
       </section>
+      <!-- ===== PROJECTS SECTION END ===== -->
 
+      <!-- ===== LANGUAGES SECTION START ===== -->
       <section class="resume-section" aria-labelledby="languages-title">
         <h2 class="resume-section-title" id="languages-title">Languages</h2>
         <ul class="resume-plain-list">
@@ -124,7 +130,9 @@
           <li>English</li>
         </ul>
       </section>
+      <!-- ===== LANGUAGES SECTION END ===== -->
 
+      <!-- ===== CONTACT SECTION START ===== -->
       <section class="resume-section" aria-labelledby="resume-contact-title">
         <h2 class="resume-section-title" id="resume-contact-title">Contact</h2>
         <ul class="resume-plain-list">
@@ -134,14 +142,15 @@
           <li>GitHub: <a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer">heshham132-ui</a></li>
         </ul>
       </section>
+      <!-- ===== CONTACT SECTION END ===== -->
     </div>
   </main>
   <footer class="site-footer">
-    <div class="container site-footer-inner">
+    <div class="container site-footer-inner footer-grid">
       <div class="footer-intro">
         <p class="footer-name">Hesham Hussein</p>
-        <p class="footer-role">Front-End Developer in training</p>
-        <p class="footer-bio">I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade.</p>
+        <p class="footer-role">Junior Front-End Developer</p>
+        <p class="footer-bio">Based in Egypt. Open to Junior roles, internships, and freelance.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <p class="footer-heading">Pages</p>
@@ -156,13 +165,13 @@
       <div class="footer-contact">
         <p class="footer-heading">Contact</p>
         <ul>
-          <li>GitHub: <a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer">heshham132-ui</a></li>
-          <li>LinkedIn: <a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer">Hesham Hussein</a></li>
-          <li>WhatsApp: <a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer">01157721879</a></li>
-          <li>Email: <a href="mailto:heshham132@gmail.com">heshham132@gmail.com</a></li>
+          <li><a href="mailto:heshham132@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Hesham">Email</a></li>
+          <li><a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer" aria-label="Chat with Hesham on WhatsApp">WhatsApp</a></li>
+          <li><a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's GitHub profile">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's LinkedIn profile">LinkedIn</a></li>
         </ul>
       </div>
-      <p class="footer-copyright">Copyright &copy; 2026 Hesham Hussein.</p>
+      <p class="footer-copyright">© 2026 Hesham Hussein</p>
     </div>
   </footer>
 </body>

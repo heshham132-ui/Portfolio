@@ -11,37 +11,31 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="galaxy" aria-hidden="true">
-    <div class="g-nebula"></div>
-    <div class="g-stars g-stars-1"></div>
-    <div class="g-stars g-stars-2"></div>
-    <div class="g-stars g-stars-3"></div>
-    <div class="g-sun"></div>
-    <div class="g-orbit g-orbit-1"><div class="g-planet g-planet-1"></div></div>
-    <div class="g-orbit g-orbit-2"><div class="g-planet g-planet-2"><span class="g-ring"></span></div></div>
-    <div class="g-orbit g-orbit-3"><div class="g-planet g-planet-3"></div></div>
-    <div class="g-shooting"></div>
-  </div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container site-header-inner">
-      <a class="site-logo" href="index.html">HESHAM.</a>
+    <div class="container site-header-inner navbar">
+      <a class="nav-logo" href="index.html">Hesham<span class="nav-logo-dot" aria-hidden="true">.</span></a>
       <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="menu-toggle" for="nav-toggle" aria-label="Toggle navigation">
-        <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <label class="nav-burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </label>
-      <nav class="primary-nav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html" aria-current="page">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html" aria-current="page">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
         </ul>
+        <a class="btn btn-outline nav-cta" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
       </nav>
     </div>
   </header>
-  <main id="main-content">
+  <main id="main">
+    <!-- ===== PROJECTS SECTION START ===== -->
     <section class="section projects-page" aria-labelledby="projects-title">
       <div class="container">
         <header class="projects-page-header">
@@ -50,7 +44,7 @@
         </header>
         <div class="grid grid-3 project-grid">
           <article class="card card-hover project-card">
-            <img class="project-image" src="../images/LIV-DIPO.jpg" alt="LIV-DIPO clothing brand landing page screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/LIV-DIPO.jpg" alt="LIV-DIPO clothing brand landing page screenshot" width="3200" height="2400" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
                 <h2>LIV-DIPO</h2>
@@ -73,7 +67,7 @@
           </article>
 
           <article class="card card-hover project-card">
-            <img class="project-image" src="../images/Zain%20Restaurant.jpg" alt="Zain Restaurant website screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/Zain%20Restaurant.jpg" alt="Zain Restaurant website screenshot" width="732" height="552" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
                 <h2>Zain Restaurant</h2>
@@ -96,7 +90,7 @@
           </article>
 
           <article class="card card-hover project-card">
-            <img class="project-image" src="../images/3.%20Company%20Website%20Builder.jpg" alt="Company Website Builder landing page screenshot" loading="lazy" decoding="async">
+            <img class="project-image" src="../images/3.%20Company%20Website%20Builder.jpg" alt="Company Website Builder landing page screenshot" width="1600" height="1200" loading="lazy" decoding="async">
             <div class="project-card-content">
               <div class="project-card-heading">
                 <h2>Company Website Builder Landing Page</h2>
@@ -120,13 +114,14 @@
         </div>
       </div>
     </section>
+    <!-- ===== PROJECTS SECTION END ===== -->
   </main>
   <footer class="site-footer">
-    <div class="container site-footer-inner">
+    <div class="container site-footer-inner footer-grid">
       <div class="footer-intro">
         <p class="footer-name">Hesham Hussein</p>
-        <p class="footer-role">Front-End Developer in training</p>
-        <p class="footer-bio">I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade.</p>
+        <p class="footer-role">Junior Front-End Developer</p>
+        <p class="footer-bio">Based in Egypt. Open to Junior roles, internships, and freelance.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <p class="footer-heading">Pages</p>
@@ -141,13 +136,13 @@
       <div class="footer-contact">
         <p class="footer-heading">Contact</p>
         <ul>
-          <li>GitHub: <a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer">heshham132-ui</a></li>
-          <li>LinkedIn: <a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer">Hesham Hussein</a></li>
-          <li>WhatsApp: <a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer">01157721879</a></li>
-          <li>Email: <a href="mailto:heshham132@gmail.com">heshham132@gmail.com</a></li>
+          <li><a href="mailto:heshham132@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Hesham">Email</a></li>
+          <li><a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer" aria-label="Chat with Hesham on WhatsApp">WhatsApp</a></li>
+          <li><a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's GitHub profile">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's LinkedIn profile">LinkedIn</a></li>
         </ul>
       </div>
-      <p class="footer-copyright">Copyright &copy; 2026 Hesham Hussein.</p>
+      <p class="footer-copyright">© 2026 Hesham Hussein</p>
     </div>
   </footer>
 </body>

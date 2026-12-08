@@ -11,37 +11,31 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="about-page">
-  <div class="galaxy" aria-hidden="true">
-    <div class="g-nebula"></div>
-    <div class="g-stars g-stars-1"></div>
-    <div class="g-stars g-stars-2"></div>
-    <div class="g-stars g-stars-3"></div>
-    <div class="g-sun"></div>
-    <div class="g-orbit g-orbit-1"><div class="g-planet g-planet-1"></div></div>
-    <div class="g-orbit g-orbit-2"><div class="g-planet g-planet-2"><span class="g-ring"></span></div></div>
-    <div class="g-orbit g-orbit-3"><div class="g-planet g-planet-3"></div></div>
-    <div class="g-shooting"></div>
-  </div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container site-header-inner">
-      <a class="site-logo" href="index.html">HESHAM.</a>
+    <div class="container site-header-inner navbar">
+      <a class="nav-logo" href="index.html">Hesham<span class="nav-logo-dot" aria-hidden="true">.</span></a>
       <input class="nav-toggle" type="checkbox" id="nav-toggle">
-      <label class="menu-toggle" for="nav-toggle" aria-label="Toggle navigation">
-        <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <label class="nav-burger" for="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </label>
-      <nav class="primary-nav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" aria-current="page">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
         </ul>
+        <a class="btn btn-outline nav-cta" href="../assets/Hesham-Hussein-CV.pdf" download>Download CV</a>
       </nav>
     </div>
   </header>
-  <main id="main-content">
+  <main id="main">
+    <!-- ===== ABOUT INTRO SECTION START ===== -->
     <section class="section about-intro" aria-labelledby="about-title">
       <div class="container about-intro-layout grid grid-2">
         <div class="about-copy">
@@ -52,11 +46,13 @@
           <p>I'm detail-oriented, a fast learner, and I enjoy solving problems and designing. I'm looking for a Junior Front-End role, an internship, or freelance work where I can grow and contribute.</p>
         </div>
         <div class="hero-photo about-photo">
-          <img src="../images/Gemini_Generated_Image_2gqlwe2gqlwe2gql.jpg" alt="Portrait of Hesham Hussein" width="320" height="320">
+          <img src="../images/Gemini_Generated_Image_2gqlwe2gqlwe2gql.jpg" alt="Portrait of Hesham Hussein" width="928" height="1152">
         </div>
       </div>
     </section>
+    <!-- ===== ABOUT INTRO SECTION END ===== -->
 
+    <!-- ===== MY STORY SECTION START ===== -->
     <section class="section my-story" aria-labelledby="my-story-title">
       <div class="container">
         <h2 class="section-title" id="my-story-title">My Story</h2>
@@ -76,7 +72,9 @@
         </div>
       </div>
     </section>
+    <!-- ===== MY STORY SECTION END ===== -->
 
+    <!-- ===== EDUCATION AND TRAINING SECTION START ===== -->
     <section class="section education-training" aria-labelledby="education-title">
       <div class="container">
         <h2 class="section-title" id="education-title">Education &amp; Training</h2>
@@ -94,7 +92,9 @@
         </div>
       </div>
     </section>
+    <!-- ===== EDUCATION AND TRAINING SECTION END ===== -->
 
+    <!-- ===== SKILLS SECTION START ===== -->
     <section class="section about-skills" aria-labelledby="about-skills-title">
       <div class="container">
         <h2 class="section-title" id="about-skills-title">Skills</h2>
@@ -121,14 +121,18 @@
         </div>
       </div>
     </section>
+    <!-- ===== SKILLS SECTION END ===== -->
 
+    <!-- ===== MARKETING BACKGROUND SECTION START ===== -->
     <section class="section marketing-background" aria-labelledby="marketing-title">
       <div class="container">
         <h2 class="section-title" id="marketing-title">How My Marketing Background Helps Me</h2>
         <p class="card marketing-background-copy">My background in Marketing and Foreign Trade helps me consider how a page communicates with visitors, how customers may respond to the information presented, and why clear content organization and visual presentation matter. It shapes how I think about the visitor experience as I continue learning front-end development.</p>
       </div>
     </section>
+    <!-- ===== MARKETING BACKGROUND SECTION END ===== -->
 
+    <!-- ===== STRENGTHS SECTION START ===== -->
     <section class="section about-strengths" aria-labelledby="strengths-title">
       <div class="container">
         <h2 class="section-title" id="strengths-title">Strengths</h2>
@@ -152,7 +156,9 @@
         </div>
       </div>
     </section>
+    <!-- ===== STRENGTHS SECTION END ===== -->
 
+    <!-- ===== CAREER GOALS SECTION START ===== -->
     <section class="section career-goals" aria-labelledby="career-goals-title">
       <div class="container">
         <h2 class="section-title" id="career-goals-title">Career Goals</h2>
@@ -163,7 +169,9 @@
         </ul>
       </div>
     </section>
+    <!-- ===== CAREER GOALS SECTION END ===== -->
 
+    <!-- ===== ABOUT CALL TO ACTION SECTION START ===== -->
     <section class="section about-cta" aria-labelledby="about-cta-title">
       <div class="container">
         <div class="cta-panel">
@@ -172,13 +180,14 @@
         </div>
       </div>
     </section>
+    <!-- ===== ABOUT CALL TO ACTION SECTION END ===== -->
   </main>
   <footer class="site-footer">
-    <div class="container site-footer-inner">
+    <div class="container site-footer-inner footer-grid">
       <div class="footer-intro">
         <p class="footer-name">Hesham Hussein</p>
-        <p class="footer-role">Front-End Developer in training</p>
-        <p class="footer-bio">I'm a Front-End Developer in training with a Bachelor of Commerce in Marketing and Foreign Trade.</p>
+        <p class="footer-role">Junior Front-End Developer</p>
+        <p class="footer-bio">Based in Egypt. Open to Junior roles, internships, and freelance.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         <p class="footer-heading">Pages</p>
@@ -193,13 +202,13 @@
       <div class="footer-contact">
         <p class="footer-heading">Contact</p>
         <ul>
-          <li>GitHub: <a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer">heshham132-ui</a></li>
-          <li>LinkedIn: <a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer">Hesham Hussein</a></li>
-          <li>WhatsApp: <a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer">01157721879</a></li>
-          <li>Email: <a href="mailto:heshham132@gmail.com">heshham132@gmail.com</a></li>
+          <li><a href="mailto:heshham132@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Hesham">Email</a></li>
+          <li><a href="https://wa.me/201157721879" target="_blank" rel="noopener noreferrer" aria-label="Chat with Hesham on WhatsApp">WhatsApp</a></li>
+          <li><a href="https://github.com/heshham132-ui" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's GitHub profile">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hesham-hussein-341427349" target="_blank" rel="noopener noreferrer" aria-label="Visit Hesham's LinkedIn profile">LinkedIn</a></li>
         </ul>
       </div>
-      <p class="footer-copyright">Copyright &copy; 2026 Hesham Hussein.</p>
+      <p class="footer-copyright">© 2026 Hesham Hussein</p>
     </div>
   </footer>
 </body>
